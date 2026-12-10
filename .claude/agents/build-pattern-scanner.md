@@ -53,7 +53,7 @@ independence-heuristic override.
    its ToS, has no viable affordable API (X), or — TrustMRR specifically — bans "using API data to
    train, fine-tune, ground, evaluate, or populate an AI model... without prior written permission" in
    its own API Acceptable Use Policy, which is exactly this pipeline's use case. Tracked at
-   [issue #10](https://github.com/qte77/agentic-signal-to-concept/issues/10). **Bolt.new (via
+   the ToS-evaluation issue (closed 2026-09-11). **Bolt.new (via
    operator StackBlitz's terms) and v0/Vercel (via Vercel's Acceptable Use Policy) resolved
    2026-09-04**: both explicitly ban automated tools/scraping/data-extraction — permissive
    `robots.txt` on both was not equivalent to ToS clearance, confirming the original caution about

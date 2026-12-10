@@ -10,7 +10,7 @@ startup/indie-project listings, following this repo's own horizontal-discovery d
 Four-state discipline (found / blocked / empty / excluded-by-scope), same as
 `signal-discoverer`'s convention. All four sources below came back **found** — none were blocked
 by ToS this pass, a different outcome than the Devpost/Lovable/Replit/Indie Hackers/TrustMRR/
-Bolt.new/v0 precedent in [issue #10](https://github.com/qte77/agentic-signal-to-concept/issues/10)
+Bolt.new/v0 precedent in the ToS-evaluation issue (closed 2026-09-11)
 and `docs/plans/0001-concept.md` §3. Read carefully anyway — "found" here means "no clause bars a
 one-off read for aggregate research," not "unrestricted for any future automated/recurring pull."
 

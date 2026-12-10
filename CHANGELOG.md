@@ -172,7 +172,7 @@ All notable changes to agentic-signal-to-concept. Format follows
   rank against actual vertical-mode yield — the ranking did not hold on raw volume, a useful negative
   result recorded in `docs/plans/0003-broad-discovery.md` rather than treated as a bug. Two follow-on
   ideas from that check (semantic clustering, trend-aware recurring discovery runs) were deferred
-  with tracking issues (#19, #20) rather than built immediately.
+  with tracking issues (#2, #3) rather than built immediately.
 - New Phase 0, `signal-discoverer` (`docs/plans/0003-broad-discovery.md`): a broad, unfiltered pull
   across Show HN and ProductHunt that surfaces candidate problem-space categories, rather than
   requiring a category named up front. First real run found 8 candidate categories (2 additional

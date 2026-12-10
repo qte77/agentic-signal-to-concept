@@ -285,7 +285,7 @@ listed as candidates, not a chosen set:**
   unambiguous.** Neither's permissive `robots.txt` was equivalent to ToS clearance, confirming the
   original caution about that distinction. **Compliant substitute for Devpost/Lovable/Replit/
   Bolt.new/v0 signal, confirmed working 2026-09-01** (tracked at
-  [issue #10](https://github.com/qte77/agentic-signal-to-concept/issues/10), opened after the user
+  the ToS-evaluation issue (closed 2026-09-11), opened after the user
   asked to scrape these directly despite the ToS findings above — declined for that reason, this is
   the alternative pursued instead): GitHub topic search — `topic:hackathon` (13,544 hits, real but
   noisy, dominated by boilerplate/starter-kit repos rather than individual submissions, needs
@@ -304,7 +304,7 @@ listed as candidates, not a chosen set:**
   outright ("Scrape, harvest, archive, or systematically reconstruct TrustMRR's database"). Unlike
   Devpost/Lovable's flat bans, the "without prior written permission" wording leaves a real door open:
   **the actionable next step is asking TrustMRR directly for permission**, not scraping around the
-  restriction. Tracked at [issue #10](https://github.com/qte77/agentic-signal-to-concept/issues/10).
+  restriction. Tracked at the ToS-evaluation issue (closed 2026-09-11).
 - **Build-in-public social threads (X/Twitter, Bluesky, Indie Hackers)** — **researched 2026-09-01,
   mixed, sharpened further by direct testing**: **X/Twitter** has no viable free or affordable API
   for aggregate search as of its Feb 2026 pricing overhaul (pay-per-usage, $0.015/post created +
@@ -405,7 +405,7 @@ small missing detail.
   Independent scraping is ruled out for both Apple and Trustpilot (explicit ToS prohibitions,
   primary-source confirmed).
 - GitHub/Devpost/AI-builder-tool-showcase/build-in-public access and ToS — **resolved, 2026-09-01,
-  tracked at [issue #10](https://github.com/qte77/agentic-signal-to-concept/issues/10)** (see §3):
+  tracked at the ToS-evaluation issue (closed 2026-09-11)** (see §3):
   Devpost, Lovable, Replit, Indie Hackers, and TrustMRR all explicitly ban scraping (TrustMRR's ban
   is conditional on "prior written permission," a real door to ask through, not a flat bar) — ruled
   out for direct access; a compliant substitute (GitHub `topic:hackathon`/`topic:lovable`/

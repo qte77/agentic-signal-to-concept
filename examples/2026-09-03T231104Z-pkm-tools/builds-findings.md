@@ -93,7 +93,7 @@ because they failed the test:
   **blocked**, not absence of signal, per the four-state discipline.
 - **Devpost, Lovable/Replit showcases, Indie Hackers, TrustMRR, Bolt.new, v0/Vercel** —
   **excluded-by-scope** per the task instructions and the spec's own step 4 (already ruled out or
-  deferred in `docs/plans/0001-concept.md` §3 and issue #10). Not attempted this run. The Show HN
+  deferred in `docs/plans/0001-concept.md` §3 and the ToS-evaluation issue, closed 2026-09-11). Not attempted this run. The Show HN
   `vibe coded`/`lovable` queries above are the spec's designated compliant substitute for this gap;
   yield specific to the PKM category was thin (most hits were general vibe-coded showcase posts, not
   PKM tools) but not zero — see immediately below.

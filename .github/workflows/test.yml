@@ -1,0 +1,26 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+      - run: uv run pytest
+      - name: Verify sourcing in checked-in findings/candidates
+        run: |
+          shopt -s nullglob
+          files=(examples/*/*findings*.md candidates/*-candidate.md)
+          if [ ${#files[@]} -gt 0 ]; then
+            uv run python scripts/verify_sourcing.py "${files[@]}"
+          else
+            echo "No findings/candidate files to verify yet."
+          fi

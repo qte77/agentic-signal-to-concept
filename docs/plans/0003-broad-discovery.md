@@ -56,7 +56,7 @@ two different filenames — N *categories* running concurrently would collide on
     "bookmark before crash" ask among 6 saturated `claude --resume` wrappers) is vertical-only by
     nature — no aggregate count can reveal it.
 11. **Next real step, not yet decided**: two discovery runs now exist, giving real material toward
-    issue #20 (trend-aware recurring runs) once there's genuine time separation between runs — this
+    issue #3 (trend-aware recurring runs) once there's genuine time separation between runs — this
     run's own note says spacing future runs further apart (or diffing `objectID`s against the prior
     run) is needed before a velocity signal means anything. Otherwise: pick a category using the
     low-count/single-source lens from item 10 — but filter out categories run 2's own text already

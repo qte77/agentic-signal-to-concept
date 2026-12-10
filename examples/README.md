@@ -126,7 +126,7 @@ family list shows a related patent still marked Active.
 A one-off research pass (not a `signal-discoverer` run) testing whether public startup/indie-project
 registries — `startups.gallery`, `betalist.com`, `uneed.best`, `wip.co` — could serve as an idea/ROI
 source. All four cleared ToS (a different outcome than the Devpost/Lovable/Replit/Indie Hackers
-precedent in issue #10), though `uneed.best`'s ToS itself would have barred a direct scrape — what
+precedent in the ToS-evaluation issue, closed 2026-09-11), though `uneed.best`'s ToS itself would have barred a direct scrape — what
 actually clears it is a sanctioned public read-only MCP server/API disclosed in its privacy policy,
 not used this pass. `startups.gallery` turned out to be VC-funded companies, not indie projects,
 despite its name. 6 niches ranked by a stated ROI/feasibility proxy (no real financial data exists

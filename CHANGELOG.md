@@ -80,6 +80,8 @@ All notable changes to agentic-signal-to-concept. Format follows
 
 ### Changed
 
+- History restarted from a single commit on 2026-12-10. Issue and PR numbers cited in earlier
+  entries and docs refer to the previous tracker; its open issues continue as #2, #3 and #4.
 - Claude Code `.claude/settings.json` sets `BASH_MAX_OUTPUT_LENGTH` to `15000` and
   `CLAUDE_AUTOCOMPACT_PCT_OVERRIDE` to `50` ([docs](https://code.claude.com/docs/en/env-vars))
 - `.github/workflows/test.yml`: top-level `permissions: contents: read`, so the job's token

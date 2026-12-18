@@ -7,7 +7,7 @@ All notable changes to agentic-signal-to-concept. Format follows
 
 ### Added
 
-- `.github/dependabot.yml`: weekly Dependabot version updates for uv (Python) and GitHub Actions
+- `.github/dependabot.yml`: monthly Dependabot version updates for uv (Python) and GitHub Actions
   (one grouped PR per ecosystem) with a 7-day cooldown
 - CodeQL workflow (`.github/workflows/codeql.yaml`) scanning `python`, `actions` on every
   push, weekly and on demand; actions pinned to full commit SHAs.

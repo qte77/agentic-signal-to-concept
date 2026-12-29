@@ -4,24 +4,35 @@ Mine public complaint and build signal — complaints and requests (Reddit, Hack
 Hunt, app-store reviews), and real build activity, "vibe coded" or conventionally built (GitHub,
 Show HN, hackathon/demo galleries, AI-builder-tool showcases, build-in-public threads), plus
 whatever other source turns out to matter — into grounded, honestly-sourced product concept
-candidates. The discovery stage of a three-tool chain. See
+candidates. The discovery stage of a three-tool product suite. See
 [`docs/plans/0001-concept.md`](docs/plans/0001-concept.md) for the real source-by-source breakdown
 and what's verified vs. still open per source.
 
-## Where this sits in the chain
+## Where this sits in the suite
 
-```
+This repo is one of three tools meant to be used together as a product suite, from raw signal to
+go-to-market. Each tool also works on its own. They connect through handoffs (one defined so far),
+not shared code. This section is the suite's single reference; the other two repos link here.
+
+```text
 agentic-signal-to-concept        -- this repo. Raw public signal -> candidate concepts.
         |
         v
 agentic-grounded-persona-eval    -- validate a candidate against sourced, grounded personas
         |                           (github.com/qte77/agentic-grounded-persona-eval)
         v
-agentic-market-research-to-gtm   -- take a validated concept through PMF / GTM / pitch
+agentic-market-research-to-gtm   -- market research, PMF and GTM for a built project
                                      (github.com/qte77/agentic-market-research-to-gtm)
 ```
 
-Each tool is independently usable; the chain is a convention, not a hard dependency.
+| Handoff | Status |
+| --- | --- |
+| signal-to-concept -> persona-eval | Defined. A candidate file maps onto persona-eval's `config/target.md` (see [`AGENTS.md`](AGENTS.md) "After running"). It feeds persona-eval's Phases 1-2 only; Phase 3 needs a live product. |
+| persona-eval -> market-research-to-gtm | Not defined yet. market-research-to-gtm takes an existing project plus an alignment target (`config/sources.md`, `config/targets.md`), so run it once the concept is built. |
+
+Stand-alone use: start at any tool. This one needs only a category (or none, in horizontal mode);
+persona-eval needs a product description, and a live URL for its Phase 3; market-research-to-gtm
+needs a project and a target.
 
 ## The problem this solves
 

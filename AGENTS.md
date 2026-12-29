@@ -80,9 +80,10 @@ Phase 1 pass produced real output.
 ## After running
 
 Run `scripts/verify_sourcing.py` against both findings files and the candidate file. To hand off a
-candidate downstream, copy its Name / Assumed ICPs into
-`agentic-grounded-persona-eval`'s `config/target.md` — its Live URL stays "Not yet built," so the
-candidate feeds that repo's Phases 1–2 only, not its live-evaluation Phase 3.
+candidate downstream, copy its Name / Slug / Assumed ICPs, and optionally its Research constraints,
+into `agentic-grounded-persona-eval`'s `config/target.md`. If the file holds more than one candidate,
+pick one. Its Live URL stays "Not yet built," so the candidate feeds that repo's Phases 1–2 only, not
+its live-evaluation Phase 3.
 
 ## Naming a concept
 

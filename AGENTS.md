@@ -18,7 +18,7 @@ without ever following up in vertical mode if the goal is just a category-landsc
 Running vertical mode on more than one category at once is where **parallel git worktrees** apply
 (see below) — horizontal mode is always a single run, never parallelized across worktrees itself.
 
-```
+```text
 Horizontal:  signal-discoverer     → discovery/<ts>-categories.md (no config/scope.md needed)
                                        ↓ human picks N categories
 Vertical ×N: complaint-miner       ─┐  parallel — single message, two Task tool calls
@@ -80,9 +80,10 @@ Phase 1 pass produced real output.
 ## After running
 
 Run `scripts/verify_sourcing.py` against both findings files and the candidate file. To hand off a
-candidate downstream, copy its Name / Assumed ICPs into
-`agentic-grounded-persona-eval`'s `config/target.md` — its Live URL stays "Not yet built," so the
-candidate feeds that repo's Phases 1–2 only, not its live-evaluation Phase 3.
+candidate downstream, copy its Name / Slug / Assumed ICPs, and optionally its Research constraints,
+into `agentic-grounded-persona-eval`'s `config/target.md`. If the file holds more than one candidate,
+pick one. Its Live URL stays "Not yet built," so the candidate feeds that repo's Phases 1–2 only, not
+its live-evaluation Phase 3.
 
 ## Naming a concept
 

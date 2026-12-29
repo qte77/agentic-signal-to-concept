@@ -38,10 +38,10 @@ yourself.**
 
 Write `candidates/<date-time-iso>-<scope-slug>-candidate.md`, tracked (not gitignored). Field
 structure mirrors `agentic-grounded-persona-eval/config/target.example.md`'s Name / Live URL /
-Assumed ICPs / Research constraints, plus an Evidence section this repo's output needs that the
+Slug / Assumed ICPs / Research constraints, plus an Evidence section this repo's output needs that the
 sibling's *input* template doesn't:
 
-```
+```markdown
 # Candidate — <Name>
 
 ## Concept candidate

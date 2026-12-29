@@ -18,7 +18,7 @@ without ever following up in vertical mode if the goal is just a category-landsc
 Running vertical mode on more than one category at once is where **parallel git worktrees** apply
 (see below) — horizontal mode is always a single run, never parallelized across worktrees itself.
 
-```
+```text
 Horizontal:  signal-discoverer     → discovery/<ts>-categories.md (no config/scope.md needed)
                                        ↓ human picks N categories
 Vertical ×N: complaint-miner       ─┐  parallel — single message, two Task tool calls

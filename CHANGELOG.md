@@ -77,41 +77,6 @@ All notable changes to agentic-signal-to-concept. Format follows
   credential this pipeline has used; EPO OPS (free, self-service OAuth2) is the lower-friction
   alternative, flagged as a real decision point for the repo owner rather than defaulted. Archived at
   `examples/2026-09-07T043304Z-patent-signal-research/`.
-
-### Changed
-
-- History restarted from a single commit on 2026-12-10. Issue and PR numbers cited in earlier
-  entries and docs refer to the previous tracker; its open issues continue as #2, #3 and #4.
-- Claude Code `.claude/settings.json` sets `BASH_MAX_OUTPUT_LENGTH` to `15000` and
-  `CLAUDE_AUTOCOMPACT_PCT_OVERRIDE` to `50` ([docs](https://code.claude.com/docs/en/env-vars))
-- README: "Where this sits in the chain" is now "Where this sits in the suite", the single
-  reference for the three-tool suite. It states that each tool works on its own, lists each handoff's
-  status, and no longer says market-research-to-gtm takes a validated concept (it takes a built
-  project; that handoff is not defined yet).
-- `AGENTS.md` "After running": the handoff to `agentic-grounded-persona-eval`'s `config/target.md`
-  now also names Slug and the optional Research constraints, and says to pick one candidate when a
-  file holds more than one.
-- `.github/workflows/test.yml`: top-level `permissions: contents: read`, so the job's token
-  is read-only instead of the repository default (CodeQL `actions/missing-workflow-permissions`).
-- `.claude/agents/signal-discoverer.md`: the GitHub search command no longer carries the
-  token-unset wrapper; a stale token is an environment fix, not part of the agent spec.
-- `docs/plans/0002-signal-to-concept-v1.md` and `docs/plans/0003-broad-discovery.md` each merged
-  with their separate `docs/handoffs/*.md` file into a single plan file, per
-  `unattended-execution.md`'s updated one-file-per-arc rule (no more separate handoff ritual). Fixed
-  a real inconsistency found while merging: 0002's remaining-work table had two contradictory rows
-  for Bolt.new/v0-Vercel (one "shipped/resolved," one still "deferred, genuine open gap") — collapsed
-  into one accurate row. Also fixed two stale docs found in the same pass: `CONTRIBUTING.md` said
-  "the three subagent .md files" (there are four, since `signal-discoverer` shipped in arc 0003);
-  `README.md`'s Status section still said "8 candidate categories" and didn't mention cv.inc/Hugging
-  Face or the five shipped candidates.
-- `docs/plans/0002-signal-to-concept-v1.md`: merge and authentication steps rewritten to neutral
-  phrasing (merging is an owner gate once CI passes; authenticate git/gh as the machine requires) —
-  the underlying facts (the ruleset gate, the "never modify or disable the ruleset" prohibition)
-  are unchanged. `docs/plans/0001-concept.md`: added a closed-plan banner noting that commands in
-  it are one machine's history, not procedure.
-
-### Added
-
 - Hugging Face Spaces added as a fifth source to `signal-discoverer.md` and `build-pattern-scanner.md`
   — a public, unauthenticated `/api/spaces` JSON endpoint with zero scrape/crawl/AI-training language
   anywhere in its ToS (independently raw-verified). One sampled hackathon org (603 independently-
@@ -230,6 +195,38 @@ All notable changes to agentic-signal-to-concept. Format follows
   completing this repo's README (humans) / AGENTS.md (agents) / CONTRIBUTING.md (both) convention,
   now stated as a workspace-level rule at `/workspaces/qte77/.claude/rules/documentation-hierarchy.md`
   (outside this repo).
+
+### Changed
+
+- History restarted from a single commit on 2026-12-10. Issue and PR numbers cited in earlier
+  entries and docs refer to the previous tracker; its open issues continue as #2, #3 and #4.
+- Claude Code `.claude/settings.json` sets `BASH_MAX_OUTPUT_LENGTH` to `15000` and
+  `CLAUDE_AUTOCOMPACT_PCT_OVERRIDE` to `50` ([docs](https://code.claude.com/docs/en/env-vars))
+- README: "Where this sits in the chain" is now "Where this sits in the suite", the single
+  reference for the three-tool suite. It states that each tool works on its own, lists each handoff's
+  status, and no longer says market-research-to-gtm takes a validated concept (it takes a built
+  project; that handoff is not defined yet).
+- `AGENTS.md` "After running": the handoff to `agentic-grounded-persona-eval`'s `config/target.md`
+  now also names Slug and the optional Research constraints, and says to pick one candidate when a
+  file holds more than one.
+- `.github/workflows/test.yml`: top-level `permissions: contents: read`, so the job's token
+  is read-only instead of the repository default (CodeQL `actions/missing-workflow-permissions`).
+- `.claude/agents/signal-discoverer.md`: the GitHub search command no longer carries the
+  token-unset wrapper; a stale token is an environment fix, not part of the agent spec.
+- `docs/plans/0002-signal-to-concept-v1.md` and `docs/plans/0003-broad-discovery.md` each merged
+  with their separate `docs/handoffs/*.md` file into a single plan file, per
+  `unattended-execution.md`'s updated one-file-per-arc rule (no more separate handoff ritual). Fixed
+  a real inconsistency found while merging: 0002's remaining-work table had two contradictory rows
+  for Bolt.new/v0-Vercel (one "shipped/resolved," one still "deferred, genuine open gap") — collapsed
+  into one accurate row. Also fixed two stale docs found in the same pass: `CONTRIBUTING.md` said
+  "the three subagent .md files" (there are four, since `signal-discoverer` shipped in arc 0003);
+  `README.md`'s Status section still said "8 candidate categories" and didn't mention cv.inc/Hugging
+  Face or the five shipped candidates.
+- `docs/plans/0002-signal-to-concept-v1.md`: merge and authentication steps rewritten to neutral
+  phrasing (merging is an owner gate once CI passes; authenticate git/gh as the machine requires) —
+  the underlying facts (the ruleset gate, the "never modify or disable the ruleset" prohibition)
+  are unchanged. `docs/plans/0001-concept.md`: added a closed-plan banner noting that commands in
+  it are one machine's history, not procedure.
 
 ### Fixed
 

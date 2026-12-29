@@ -6,7 +6,7 @@ gitignored** — a candidate is the deliverable, not working evidence.
 
 Written by `concept-synthesizer`, only after at least one of `complaint-miner` or
 `build-pattern-scanner` has produced real findings for the same scope. Field structure mirrors
-`agentic-grounded-persona-eval/config/target.example.md` (Name / Live URL / Assumed ICPs / Research
-constraints) plus an Evidence section — see `.claude/agents/concept-synthesizer.md` for the exact
+`agentic-grounded-persona-eval/config/target.example.md` (Name / Live URL / Slug / Assumed ICPs /
+Research constraints) plus an Evidence section — see `.claude/agents/concept-synthesizer.md` for the exact
 shape. A candidate's Live URL stays "Not yet built" until something ships; until then it feeds that
 sibling repo's Phases 1–2 only, not its live-evaluation Phase 3.

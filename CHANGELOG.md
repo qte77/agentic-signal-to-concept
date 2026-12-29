@@ -208,7 +208,8 @@ All notable changes to agentic-signal-to-concept. Format follows
   project; that handoff is not defined yet).
 - `AGENTS.md` "After running": the handoff to `agentic-grounded-persona-eval`'s `config/target.md`
   now also names Slug and the optional Research constraints, and says to pick one candidate when a
-  file holds more than one.
+  file holds more than one. `candidates/README.md` and `concept-synthesizer.md` now list Slug among
+  the mirrored fields too.
 - `.github/workflows/test.yml`: top-level `permissions: contents: read`, so the job's token
   is read-only instead of the repository default (CodeQL `actions/missing-workflow-permissions`).
 - `.claude/agents/signal-discoverer.md`: the GitHub search command no longer carries the

@@ -200,6 +200,9 @@ All notable changes to agentic-signal-to-concept. Format follows
 
 ### Changed
 
+- `.claude/settings.json` no longer sets `CLAUDE_AUTOCOMPACT_PCT_OVERRIDE`:
+  with the user-level `CLAUDE_CODE_AUTO_COMPACT_WINDOW=200000` it made
+  compaction fire at about 100K tokens
 - History restarted from a single commit on 2026-12-10. Issue and PR numbers cited in earlier
   entries and docs refer to the previous tracker; its open issues continue as #2, #3 and #4.
 - Claude Code `.claude/settings.json` sets `BASH_MAX_OUTPUT_LENGTH` to `15000` and

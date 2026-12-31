@@ -202,8 +202,8 @@ All notable changes to agentic-signal-to-concept. Format follows
 
 - History restarted from a single commit on 2026-12-10. Issue and PR numbers cited in earlier
   entries and docs refer to the previous tracker; its open issues continue as #2, #3 and #4.
-- Claude Code `.claude/settings.json` sets `BASH_MAX_OUTPUT_LENGTH` to `15000` and
-  `CLAUDE_AUTOCOMPACT_PCT_OVERRIDE` to `50` ([docs](https://code.claude.com/docs/en/env-vars))
+- Claude Code `.claude/settings.json` sets `BASH_MAX_OUTPUT_LENGTH` to `15000`
+  ([docs](https://code.claude.com/docs/en/env-vars))
 - README: "Where this sits in the chain" is now "Where this sits in the suite", the single
   reference for the three-tool suite. It states that each tool works on its own, lists each handoff's
   status, and no longer says market-research-to-gtm takes a validated concept (it takes a built
